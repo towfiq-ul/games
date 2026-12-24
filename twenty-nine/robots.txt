@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://towfiq-ul.github.io/twenty-nine/sitemap.xml

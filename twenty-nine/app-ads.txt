@@ -1,0 +1,2 @@
+# AdMob publisher id. Serve this file at the root of the website listed in the Play Store listing.
+google.com, pub-4391018662366390, DIRECT, f08c47fec0942fa0

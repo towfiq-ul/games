@@ -1,0 +1,18 @@
+# Never commit credentials to this public repo
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+keys/
+credentials*.json
+service-account*.json
+google-services.json
+*.mobileprovision
+
+# Claude Code's own files stay local
+/CLAUDE.md
+/.claude/

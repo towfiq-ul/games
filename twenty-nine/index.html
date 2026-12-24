@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>29 Twenty Nine Card Game: bid, hide the trump, win the Jacks</title>
+<meta name="description" content="Play 29 (Twenty-Nine), the classic trick-taking card game loved by players around the world. Offline against the computer, or with friends nearby over Wi-Fi and Bluetooth. Every house rule.">
+<link rel="canonical" href="https://towfiq-ul.github.io/twenty-nine/">
+<meta name="theme-color" content="#17171A">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="29 Twenty Nine Card Game">
+<meta property="og:title" content="Twenty-Nine: the classic 29 card game">
+<meta property="og:description" content="Bid for your team, hide the trump and win the Jacks. Offline, or with friends over Wi-Fi and Bluetooth.">
+<meta property="og:url" content="https://towfiq-ul.github.io/twenty-nine/">
+<meta property="og:image" content="https://towfiq-ul.github.io/twenty-nine/assets/img/og-1024x500.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Four Jacks fanned over a green card table with a gold 29 badge">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/CormorantGaramond_600SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Inter_400Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="assets/site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "29 Twenty Nine Card Game",
+  "operatingSystem": "Android",
+  "applicationCategory": "GameApplication",
+  "genre": "Card",
+  "description": "The classic 29 card game: bid, hide the trump, win the Jacks. Wi-Fi or offline.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "image": "https://towfiq-ul.github.io/twenty-nine/assets/img/og-1024x500.jpg",
+  "url": "https://towfiq-ul.github.io/twenty-nine/"
+}
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.859a10 10 0 0 1 14 0"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/></symbol>
+  <symbol id="i-bt" viewBox="0 0 24 24"><path d="m7 7 10 10-5 5V2l5 5L7 17"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3M14 2v4M8 10v4M16 18v4"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"/><path d="M5 21h14"/></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r="1"/><circle cx="17.5" cy="10.5" r="1"/><circle cx="8.5" cy="7.5" r="1"/><circle cx="6.5" cy="12.5" r="1"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol>
+  <symbol id="i-rotate" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+  <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Twenty-Nine home"><img src="assets/img/icon-192.webp" alt="" width="36" height="36">Twenty-Nine</a>
+    <button class="nav-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><svg class="icon"><use href="#i-menu"/></svg></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#play">Ways to play</a>
+      <a href="#screens">Screens</a>
+      <a href="how-to-play/">How to play</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-gold" href="#get">Get the app</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="felt hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Card game</p>
+        <h1 id="hero-title">Twenty-Nine</h1>
+        <p class="tag">Bid for your team, hide the trump, win the Jacks.</p>
+        <p class="lede">The classic trick-taking card game loved by players around the world. Play offline against the computer, or with friends across the room over Wi-Fi and Bluetooth with no internet at all.</p>
+        <div class="cta-row">
+          <a class="play-badge" id="get" href="https://play.google.com/store/apps/details?id=com.advancedinventorybd.twentynine"><img src="assets/img/google-play-badge.png" width="188" height="56" alt="Get it on Google Play"></a>
+          <a class="btn btn-ghost" href="how-to-play/"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Learn the rules</a>
+        </div>
+        <div class="qr">
+          <img src="assets/img/play-qr.svg" width="88" height="88" alt="QR code linking to 29 Twenty Nine Card Game on Google Play">
+          <p><b>Scan with your phone</b>Opens the app on Google Play</p>
+        </div>
+        <p class="hero-note">Free. No account needed. No real-money play.</p>
+      </div>
+      <div class="devices">
+        <div class="phone back"><img src="assets/img/4-play-bright-360.webp" width="360" height="640" alt="" fetchpriority="low"></div>
+        <div class="phone front"><img src="assets/img/3-play-dark-540.webp" srcset="assets/img/3-play-dark-360.webp 360w, assets/img/3-play-dark-540.webp 540w" sizes="270px" width="540" height="960" alt="A game in progress on the green table: West has called 17 with a hidden trump, and your hand holds the Jack of diamonds." fetchpriority="high"></div>
+        <div class="chip29 num" aria-hidden="true">29</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="facts" role="list" aria-label="The game at a glance">
+    <div role="listitem"><b>4</b><span>Players</span></div>
+    <div role="listitem"><b>2</b><span>Teams</span></div>
+    <div role="listitem"><b>32</b><span>Cards</span></div>
+    <div role="listitem"><b>28</b><span>Points a round</span></div>
+  </div>
+
+  <!-- Ways to play -->
+  <section class="section" id="play" aria-labelledby="play-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Play your way</p>
+        <h2 id="play-title">A full table, wherever you are</h2>
+        <p>Pick your seat and your partner. When there aren't four of you, the computer takes the empty seats.</p>
+      </div>
+      <div class="modes reveal">
+        <div class="mode">
+          <div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></div>
+          <div><h3>Single player</h3><p>You and three computer players, at Easy, Normal or Hard. Works with no connection at all.</p></div>
+        </div>
+        <div class="mode">
+          <div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></div>
+          <div><h3>Online, coming later</h3><p>Private tables with a shareable link are on the way. Until then, play together over Wi-Fi or Bluetooth.</p></div>
+        </div>
+        <div class="mode">
+          <div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg></div>
+          <div><h3>Same Wi-Fi</h3><p>Everyone on the same network sits at one phone's table. No internet needed.</p></div>
+        </div>
+        <div class="mode">
+          <div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-bt"/></svg></div>
+          <div><h3>Phones nearby</h3><p>Play over Bluetooth on a bus, at a picnic, or anywhere the signal drops.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screens -->
+  <section class="section alt" id="screens" aria-labelledby="screens-title">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">Inside the app</p>
+        <h2 id="screens-title">Made to feel like the real table</h2>
+        <p>Ivory cards on felt, scores kept on the traditional sixes, and nothing in the way of the game.</p>
+      </div>
+    </div>
+    <div class="shots-wrap">
+      <ul class="shots" aria-label="App screenshots" tabindex="0">
+        <li><figure><div class="phone"><img src="assets/img/1-home-360.webp" srcset="assets/img/1-home-360.webp 360w, assets/img/1-home-540.webp 540w" sizes="250px" width="360" height="640" loading="lazy" alt="Home screen with the Twenty-Nine logo and two choices: Single player and Multiplayer."></div><figcaption><b>Start in a tap</b>Single player or multiplayer</figcaption></figure></li>
+        <li><figure><div class="phone"><img src="assets/img/2-bidding-360.webp" srcset="assets/img/2-bidding-360.webp 360w, assets/img/2-bidding-540.webp 540w" sizes="250px" width="360" height="640" loading="lazy" alt="Bidding panel over the table: the high bid is 16 and you can choose 17 to 28 or pass."></div><figcaption><b>Bid for your team</b>From 16 up to 28</figcaption></figure></li>
+        <li><figure><div class="phone"><img src="assets/img/3-play-dark-360.webp" srcset="assets/img/3-play-dark-360.webp 360w, assets/img/3-play-dark-540.webp 540w" sizes="250px" width="360" height="640" loading="lazy" alt="Play on the dark green table with a hidden trump card shown face down at the top."></div><figcaption><b>Hide the trump</b>Only the bidder knows it</figcaption></figure></li>
+        <li><figure><div class="phone"><img src="assets/img/4-play-bright-360.webp" srcset="assets/img/4-play-bright-360.webp 360w, assets/img/4-play-bright-540.webp 540w" sizes="250px" width="360" height="640" loading="lazy" alt="The same table in the bright appearance, with light felt and cards."></div><figcaption><b>Dark or bright</b>Or follow your phone</figcaption></figure></li>
+        <li><figure><div class="phone"><img src="assets/img/5-themes-360.webp" srcset="assets/img/5-themes-360.webp 360w, assets/img/5-themes-540.webp 540w" sizes="250px" width="360" height="640" loading="lazy" alt="Settings showing six table colours and six card backs, each marked with a 29 monogram."></div><figcaption><b>Six tables, six backs</b>Forest to Royal</figcaption></figure></li>
+        <li><figure><div class="phone"><img src="assets/img/6-how-to-play-360.webp" srcset="assets/img/6-how-to-play-360.webp 360w, assets/img/6-how-to-play-540.webp 540w" sizes="250px" width="360" height="640" loading="lazy" alt="The How to play screen explaining card points, bidding and scoring."></div><figcaption><b>Rules built in</b>New players learn fast</figcaption></figure></li>
+      </ul>
+      <div class="shots-ctrl">
+        <button type="button" data-shots="prev" aria-label="Previous screenshot"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+        <button type="button" data-shots="next" aria-label="Next screenshot"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Learn -->
+  <section class="section" id="learn" aria-labelledby="learn-title">
+    <div class="wrap learn">
+      <div class="reveal">
+        <p class="eyebrow">Learn in a minute</p>
+        <h2 id="learn-title" style="font-size:clamp(38px,6vw,56px)">The Jacks are king</h2>
+        <p style="color:var(--text2);font-size:18px;margin-top:16px">32 cards rank J, 9, A, 10, K, Q, 8, 7. Only the top four carry points, 28 in a round.</p>
+        <ul class="rank-row" aria-label="Card order, highest first">
+          <li>J</li><li>9</li><li>A</li><li>10</li><li>K</li><li>Q</li><li>8</li><li>7</li>
+        </ul>
+        <div class="cards">
+          <div class="pc" role="img" aria-label="Jack of spades, 3 points"><span class="rk">J</span><span class="st">♠</span><span class="ct">♠</span><span class="pt">3</span></div>
+          <div class="pc red" role="img" aria-label="Nine of hearts, 2 points"><span class="rk">9</span><span class="st">♥</span><span class="ct">♥</span><span class="pt">2</span></div>
+          <div class="pc" role="img" aria-label="Ace of clubs, 1 point"><span class="rk">A</span><span class="st">♣</span><span class="ct">♣</span><span class="pt">1</span></div>
+          <div class="pc red" role="img" aria-label="Ten of diamonds, 1 point"><span class="rk">10</span><span class="st">♦</span><span class="ct">♦</span><span class="pt">1</span></div>
+        </div>
+        <a class="btn btn-ghost" href="how-to-play/">Read the full rules <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <ol class="steps reveal">
+        <li><h3>Bid</h3><p>After four cards each, say how many points your team will win, from 16 up to 28, or pass.</p></li>
+        <li><h3>Hide the trump</h3><p>The highest bidder picks a secret trump suit, or lets their 7th card decide, lying face down on the table.</p></li>
+        <li><h3>Play eight tricks</h3><p>Follow suit if you can. If you can't, ask to see the trump, and from then on trumps beat every other suit.</p></li>
+        <li><h3>Score on the sixes</h3><p>Make your bid to gain a game point, miss it to lose one. Six red pips wins the game.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section alt" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Every house rule</p>
+        <h2 id="features-title">Play it the way your family does</h2>
+        <p>29 is played a little differently in every house. Switch each rule on or off in Settings.</p>
+      </div>
+      <div class="grid three">
+        <article class="tile reveal">
+          <div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-crown"/></svg></div>
+          <h3>Bidding</h3>
+          <ul class="ticks">
+            <li>Single or multiple calls</li>
+            <li>Bidding in pairs, and the first caller's hold</li>
+            <li>Lowest bid anywhere from 14 to 20</li>
+          </ul>
+        </article>
+        <article class="tile reveal">
+          <div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg></div>
+          <h3>Trump and play</h3>
+          <ul class="ticks">
+            <li>Secret trump from the dice, or the 7th card face down</li>
+            <li>Marriage: King and Queen of trump, ±4</li>
+            <li>Optional last-trick point, making 29</li>
+          </ul>
+        </article>
+        <article class="tile reveal">
+          <div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-gauge"/></svg></div>
+          <h3>Stakes and redeals</h3>
+          <ul class="ticks">
+            <li>Double and redouble</li>
+            <li>Single hand and the full-board bonus</li>
+            <li>Redeal on a weak first four or four Jacks</li>
+          </ul>
+        </article>
+        <article class="tile reveal">
+          <div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-palette"/></svg></div>
+          <h3>Your table</h3>
+          <p>Dark and bright modes, six felt colours and six card backs, each with the 29 monogram.</p>
+        </article>
+        <article class="tile reveal">
+          <div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-sound"/></svg></div>
+          <h3>Real card sounds</h3>
+          <p>A real shuffle, the snap of every card on the table and the sweep of a won trick, with claps and cheers for the big moments.</p>
+        </article>
+        <article class="tile reveal">
+          <div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-rotate"/></svg></div>
+          <h3>Portrait or landscape</h3>
+          <p>Hold the phone however you like. The table lays itself out to fit.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promise -->
+  <section class="section" aria-labelledby="promise-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Fair play</p>
+        <h2 id="promise-title">A game, played for fun</h2>
+      </div>
+      <div class="promise reveal">
+        <div><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><p><b>No account needed</b><span>Your games and settings stay on your phone.</span></p></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg><p><b>Optional Google sign-in</b><span>For achievements, leaderboards and your progress on a new phone.</span></p></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#i-ban"/></svg><p><b>No real money</b><span>No betting and nothing to buy. Free, with ads.</span></p></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><p><b>Clean ads only</b><span>No adult, dating or gambling ads. <a href="privacy-policy/">Privacy policy</a></span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-title">Before you deal</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Is it free?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><p>Yes. The app is free and shows ads. There are no in-app purchases and no real-money play.</p></div>
+        </details>
+        <details>
+          <summary>Can I play without the internet?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><p>Yes. Single player works fully offline, and friends nearby can play together over the same Wi-Fi or over Bluetooth with no internet connection.</p></div>
+        </details>
+        <details>
+          <summary>What if we don't have four people?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><p>Multiplayer tables take 2, 3 or 4 people. The computer plays the other seats, so every game has four players.</p></div>
+        </details>
+        <details>
+          <summary>Our house plays 29 differently. Can I change the rules?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><p>Almost certainly. The lowest bid, single or multiple calls, bidding in pairs, the 7th-card trump, marriage, double and redouble, single hand, the last-trick point and redeals can all be set in Settings. In multiplayer, the host's settings decide the rules for the table.</p></div>
+        </details>
+        <details>
+          <summary>Do I need an account?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><p>No. Choose a player name and play. If you sign in with Google Play Games, you also earn achievements, climb the leaderboards, and your statistics and the game in progress follow you to a new phone.</p></div>
+        </details>
+        <details>
+          <summary>When can I get it, and is there an iPhone version?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><p>The Android app is coming soon to Google Play. An iPhone version is planned but not available yet.</p></div>
+        </details>
+        <details>
+          <summary>Who is it for?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><p>Anyone aged 16 and over who enjoys card games, from players who grew up with 29 to newcomers learning it from the built-in rules.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing -->
+  <section class="felt closing" aria-labelledby="closing-title">
+    <div class="wrap">
+      <h2 id="closing-title">Take your seat</h2>
+      <p>Twenty-Nine is coming soon to Google Play. Learn the rules now and be ready for the first deal.</p>
+      <div class="cta-row">
+        <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.advancedinventorybd.twentynine"><img src="assets/img/google-play-badge.png" width="188" height="56" alt="Get it on Google Play" loading="lazy"></a>
+        <a class="btn btn-gold" href="how-to-play/">How to play 29 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="qr qr-lg">
+        <img src="assets/img/play-qr.svg" width="120" height="120" alt="QR code linking to 29 Twenty Nine Card Game on Google Play" loading="lazy">
+        <p><b>On a computer?</b>Scan with your phone to open Google Play</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© <span id="year">2026</span> 29 Twenty Nine Card Game<br><small>Google Play and the Google Play logo are trademarks of Google LLC.</small></p>
+    <nav aria-label="Footer">
+      <a href="how-to-play/">How to play</a>
+      <a href="privacy-policy/">Privacy policy</a>
+      <a href="mailto:towfiq106@gmail.com">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
