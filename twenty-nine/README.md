@@ -2,9 +2,9 @@
 
 Public website for the 29 Twenty Nine Card Game app, served by GitHub Pages:
 
-- https://towfiq-ul.github.io/twenty-nine/ — landing page
-- https://towfiq-ul.github.io/twenty-nine/how-to-play/ — full rules
-- https://towfiq-ul.github.io/twenty-nine/privacy-policy/ — privacy policy (linked from Google Play and the app)
+- https://towfiq-ul.github.io/games/twenty-nine/ — landing page
+- https://towfiq-ul.github.io/games/twenty-nine/how-to-play/ — full rules
+- https://towfiq-ul.github.io/games/twenty-nine/privacy-policy/ — privacy policy (linked from Google Play and the app)
 
 Plain static HTML and CSS, no build step. Shared styles and script live in `assets/`
 (`site.css`, `site.js`); fonts are self-hosted Latin subsets of Cormorant Garamond and Inter,
