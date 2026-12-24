@@ -309,3 +309,56 @@ table.pts tfoot td { border-bottom: 0; color: var(--text); font-weight: 600; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+/* ---------- Play a trick (assets/trick.js) ---------- */
+[hidden] { display: none !important; }
+.trick-grid { display: grid; gap: 32px; }
+.trick-panel { order: 1; } /* on a phone: under the cards, where the thumb is */
+.trick-grid .section-head { margin-bottom: 0; }
+.trick-dots { list-style: none; display: flex; gap: 8px; padding: 0; margin: 0; }
+.trick-dots li { width: 40px; height: 6px; border-radius: 3px; background: var(--line2); }
+.trick-dots li[aria-current] { background: var(--gold); }
+.trick-title { font-size: 32px; margin-top: 16px; }
+.trick-say { margin: 8px 0 0; font-size: 18px; color: var(--text2); min-height: 6.4em; max-width: 34em; }
+.trick-do { display: flex; flex-wrap: wrap; gap: 12px; min-height: 48px; }
+.table29 { padding: 26px 16px 24px; border-radius: 28px; box-shadow: 0 30px 60px -30px rgba(0,0,0,.7); }
+.table29.felt::before { inset: 12px; border-radius: 120px 120px 20px 20px; }
+.seats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-areas: ". n ." "w t e" ". y ."; gap: 4px 8px; place-items: center; }
+.seat { display: grid; justify-items: center; gap: 6px; font-size: 14px; line-height: 1.3; text-align: center; color: #D9D4C9; }
+.seat[data-seat="north"] { grid-area: n; } .seat[data-seat="west"] { grid-area: w; } .seat[data-seat="east"] { grid-area: e; } .seat[data-seat="you"] { grid-area: y; }
+.seat.won { color: #E0C58F; font-weight: 600; }
+.slot { width: 66px; aspect-ratio: 5 / 7; border-radius: 9px; border: 1px dashed rgba(255,255,255,.28); }
+.slot:not(:empty) { border-color: transparent; }
+.seat.won .slot { box-shadow: 0 0 0 3px #CCA968, 0 0 28px rgba(224,197,143,.45); }
+.seat[data-seat="west"] .slot { rotate: -5deg; } .seat[data-seat="east"] .slot { rotate: 4deg; }
+.trump { grid-area: t; display: grid; justify-items: center; gap: 6px; font-size: 13px; text-align: center; color: #D9D4C9; }
+.trump b { width: 40px; aspect-ratio: 5 / 7; border-radius: 6px; display: grid; place-items: center; border: 2px solid #F7F3EA; background: repeating-linear-gradient(45deg, #5A2C2C 0 3px, #472222 3px 6px); font: 26px/1 system-ui, sans-serif; color: var(--card-red); }
+.trump.shown b { background: #F7F3EA; }
+.hand { display: flex; justify-content: center; gap: 8px; margin-top: 22px; }
+
+.tc { position: relative; display: block; width: 100%; aspect-ratio: 5 / 7; padding: 0; border-radius: 9px; background: var(--paper); border: 1px solid var(--paper-edge); color: var(--card-black); box-shadow: 0 10px 22px -10px rgba(0,0,0,.6); font-family: var(--serif); font-variant-numeric: lining-nums; }
+.tc.red { color: var(--card-red); }
+.tc .rk { position: absolute; left: 7px; top: 3px; font-size: 24px; font-weight: 600; line-height: 1; }
+.tc .st { position: absolute; left: 7px; top: 28px; font: 14px/1 system-ui, sans-serif; }
+.tc .ct { position: absolute; right: 8px; bottom: 9px; font: 32px/1 system-ui, sans-serif; }
+.tc.court .ct { font: 600 38px/1 var(--serif); }
+.tc .pt { position: absolute; left: 5px; bottom: 6px; width: 22px; height: 22px; border-radius: 50%; background: #CCA968; color: #17130B; display: grid; place-items: center; font: 600 13px/1 var(--sans); }
+.hand .tc { flex: 0 1 82px; min-width: 0; cursor: pointer; touch-action: manipulation; transition: transform .2s var(--ease), opacity .2s; }
+.hand .tc:disabled { cursor: default; opacity: .55; }
+.hand .tc.gone { opacity: 0; }
+.hand .tc:focus-visible { outline: 3px solid #E0C58F; }
+@media (hover: hover) { .hand .tc:hover:not(:disabled) { transform: translateY(-10px); } }
+.hand .tc:active:not(:disabled) { transform: translateY(-4px); }
+@media (min-width: 560px) { .slot { width: 78px; } .table29 { padding: 32px 28px 30px; } }
+@media (min-width: 900px) { .trick-grid { grid-template-columns: .85fr 1fr; grid-template-rows: auto 1fr; gap: 32px 64px; } .table29 { grid-column: 2; grid-row: 1 / 3; } }
+
+/* The table comes together: phones slide in, cards land where they are played. */
+@media (prefers-reduced-motion: no-preference) {
+  .phone.front, .phone.back, .chip29 { animation: arrive .7s var(--ease) backwards; }
+  .phone.front { animation-delay: .1s; } .chip29 { animation-delay: .3s; }
+  .slot .tc { animation: land .3s var(--ease) backwards; }
+  .hand .tc.no { animation: no .3s; }
+  @keyframes arrive { from { opacity: 0; translate: 0 48px; } }
+  @keyframes land { from { opacity: 0; translate: 0 40px; } }
+  @keyframes no { 25% { translate: -6px 0; } 75% { translate: 6px 0; } }
+}

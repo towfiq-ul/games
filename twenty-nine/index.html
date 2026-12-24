@@ -24,6 +24,7 @@
 <link rel="stylesheet" href="assets/site.css">
 <script>document.documentElement.classList.add('js')</script>
 <script src="assets/site.js" defer></script>
+<script src="assets/trick.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -70,6 +71,7 @@
     <a class="brand" href="./" aria-label="Twenty-Nine home"><img src="assets/img/icon-192.webp" alt="" width="36" height="36">Twenty-Nine</a>
     <button class="nav-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><svg class="icon"><use href="#i-menu"/></svg></button>
     <nav class="nav" id="nav" aria-label="Main">
+      <a href="#trick" data-needs="trick" hidden>Play a trick</a>
       <a href="#play">Ways to play</a>
       <a href="#screens">Screens</a>
       <a href="how-to-play/">How to play</a>
@@ -90,7 +92,8 @@
         <p class="lede">The classic trick-taking card game loved by players around the world. Play offline against the computer, or with friends across the room over Wi-Fi and Bluetooth with no internet at all.</p>
         <div class="cta-row">
           <a class="play-badge" id="get" href="https://play.google.com/store/apps/details?id=com.advancedinventorybd.twentynine"><img src="assets/img/google-play-badge.png" width="188" height="56" alt="Get it on Google Play"></a>
-          <a class="btn btn-ghost" href="how-to-play/"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Learn the rules</a>
+          <a class="btn btn-ghost" href="#trick" data-needs="trick" hidden>Play a trick right here</a>
+          <a class="btn btn-ghost" data-without="trick" href="how-to-play/"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Learn the rules</a>
         </div>
         <div class="qr">
           <img src="assets/img/play-qr.svg" width="88" height="88" alt="QR code linking to 29 Twenty Nine Card Game on Google Play">
@@ -112,6 +115,40 @@
     <div role="listitem"><b>32</b><span>Cards</span></div>
     <div role="listitem"><b>28</b><span>Points a round</span></div>
   </div>
+
+  <!-- Play a trick: shown and run by assets/trick.js -->
+  <section class="section" id="trick" aria-labelledby="trick-heading" hidden>
+    <div class="wrap trick-grid">
+      <div class="section-head">
+        <h2 id="trick-heading">Play a trick</h2>
+        <p>Three tricks, one card each. The gold number is what a card is worth.</p>
+      </div>
+      <div class="trick-panel">
+        <ol class="trick-dots" aria-label="Tricks">
+          <li><span class="sr-only">First trick</span></li>
+          <li><span class="sr-only">Second trick</span></li>
+          <li><span class="sr-only">Third trick</span></li>
+        </ol>
+        <h3 class="trick-title"></h3>
+        <p class="trick-say" role="status"></p>
+        <div class="trick-do">
+          <button class="btn btn-ghost" type="button" data-do="ask" hidden>Ask to see the trump</button>
+          <button class="btn btn-ghost" type="button" data-do="again" hidden>Try it again</button>
+          <button class="btn btn-gold" type="button" data-do="next" hidden>Next trick</button>
+        </div>
+      </div>
+      <div class="felt table29">
+        <div class="seats">
+          <div class="seat" data-seat="north">North, your partner<div class="slot"></div></div>
+          <div class="seat" data-seat="west">West<div class="slot"></div></div>
+          <div class="trump" hidden><b aria-hidden="true"></b><span></span></div>
+          <div class="seat" data-seat="east">East, led<div class="slot"></div></div>
+          <div class="seat" data-seat="you"><div class="slot"></div>You</div>
+        </div>
+        <div class="hand" role="group" aria-label="Your cards"></div>
+      </div>
+    </div>
+  </section>
 
   <!-- Ways to play -->
   <section class="section" id="play" aria-labelledby="play-title">
