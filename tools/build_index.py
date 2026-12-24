@@ -98,12 +98,14 @@ def card(folder, first):
             f'  <a href="{quote(folder.name)}/">']
     if image:
         loading = 'fetchpriority="high"' if first else 'loading="lazy"'
-        rows.append(f'    <img src="{escape(image)}" alt="" {loading}>')
+        rows.append(f'    <div class="shot"><img src="{escape(image)}" alt="" {loading}></div>')
     rows += ['    <div class="about">', f"      <h2>{escape(name)}</h2>"]
     if line:
         rows.append(f"      <p>{escape(line)}</p>")
     if status:
         rows.append(f'      <p class="status">{status}</p>')
+    if first:
+        rows.append('      <p class="go">See the game</p>')
     rows += ["    </div>", "  </a>", "</li>"]
     return "\n".join("    " + row for row in rows)
 
