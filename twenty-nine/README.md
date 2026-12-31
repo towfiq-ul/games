@@ -4,6 +4,7 @@ Public website for the 29 Twenty Nine Card Game app, served by GitHub Pages:
 
 - https://towfiq-ul.github.io/games/twenty-nine/ — landing page
 - https://towfiq-ul.github.io/games/twenty-nine/how-to-play/ — full rules
+- https://towfiq-ul.github.io/games/twenty-nine/contact-us/ — contact form (embedded from contact.advancedinventorybd.com)
 - https://towfiq-ul.github.io/games/twenty-nine/privacy-policy/ — privacy policy (linked from Google Play and the app)
 
 Plain static HTML and CSS, no build step. Shared styles and script live in `assets/`
