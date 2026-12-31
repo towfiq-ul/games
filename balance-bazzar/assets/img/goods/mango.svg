@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='360' height='240' viewBox='0 0 120 80'><linearGradient id='m' x1='0' y1='0' x2='0.9' y2='1'><stop offset='0' stop-color='#FFD94A'/><stop offset='0.55' stop-color='#F5A01E'/><stop offset='1' stop-color='#D8502A'/></linearGradient><g stroke='#2A1A12' stroke-width='4' stroke-linejoin='round' stroke-linecap='round' fill='none'>
+<path d='M15 48 C12 24 38 10 64 10 C94 10 110 27 106 46 C102 63 82 70 57 70 C34 70 17 63 15 48 Z' fill='url(#m)'/>
+<path d='M88 15 C90 9 95 7 99 8' stroke-width='5'/>
+<path d='M88 16 C70 3 52 8 46 18 C62 25 78 23 88 16 Z' fill='#3C9156'/>
+<path d='M85 16 C72 13 60 14 51 17' stroke-width='2'/>
+</g>
+<path d='M28 42 C29 32 37 25 46 23' stroke='#FFF3B8' stroke-width='6' stroke-linecap='round' fill='none'/>
+<g fill='#B5402A' fill-opacity='0.6'><circle cx='72' cy='50' r='2'/><circle cx='82' cy='42' r='2'/><circle cx='62' cy='57' r='2'/><circle cx='88' cy='52' r='1.8'/></g></svg>

@@ -1,0 +1,179 @@
+/* The colours and lettering of the game: hand-painted signs over a market street. */
+@font-face { font-family: Galada; src: url(../assets/fonts/Galada-Regular.ttf); font-display: swap; }
+@font-face { font-family: Siliguri; src: url(../assets/fonts/HindSiliguri-Regular.ttf); font-weight: 400; font-display: swap; }
+@font-face { font-family: Siliguri; src: url(../assets/fonts/HindSiliguri-SemiBold.ttf); font-weight: 600; font-display: swap; }
+:root {
+  --brick: #B5402A; --deep: #862D20; --turmeric: #F2A71B; --leaf: #2E7D4F; --night: #17462F; --cream: #FFF4DC; --shade: #EBD3A2; --ink: #2A1A12;
+  --side: clamp(20px, 5vw, 72px);
+  --edge: 3px solid var(--ink);
+}
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { font: 400 1.125rem/1.55 Siliguri, system-ui, sans-serif; color: var(--ink); background: var(--cream); overflow-x: hidden; }
+h1, h2, h3, .brand span, .brandline { font-family: Galada, cursive; font-weight: 400; line-height: 1.15; text-wrap: balance; }
+h2 { font-size: clamp(2.1rem, 5.2vw, 3.6rem); }
+h3 { font-size: 1.7rem; }
+p { max-width: 58ch; text-wrap: pretty; }
+img, video { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: .2em; }
+button { font: 600 1.0625rem/1.2 Siliguri, sans-serif; color: var(--ink); cursor: pointer; border: var(--edge); border-radius: 10px; background: var(--cream); min-height: 48px; padding: 10px 20px; touch-action: manipulation; }
+:focus-visible { outline: 4px solid var(--turmeric); outline-offset: 3px; }
+.skip { position: absolute; left: -999px; z-index: 9; background: var(--cream); padding: 12px 18px; }
+.skip:focus { left: 12px; top: 12px; }
+
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 10px var(--side); background: var(--brick); color: var(--cream); border-bottom: var(--edge); }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-size: 1.5rem; }
+.brand img { border-radius: 9px; border: 2px solid var(--ink); }
+.tongue { display: flex; }
+.tongue button { min-height: 44px; padding: 6px 14px; border-radius: 0; font-size: 1rem; background: transparent; color: var(--cream); border-color: var(--cream); border-width: 2px; }
+.tongue button:first-child { border-radius: 9px 0 0 9px; border-right: 0; }
+.tongue button:last-child { border-radius: 0 9px 9px 0; }
+.tongue button[aria-pressed=true] { background: var(--cream); color: var(--ink); }
+
+/* The street, with a painted board hanging over its left side */
+.hero { position: relative; border-bottom: var(--edge); background: var(--ink); }
+.stage { position: relative; height: clamp(500px, calc(100svh - 68px), 900px); overflow: hidden; }
+.stage video, .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.stage video { object-fit: cover; }
+.board { position: absolute; left: var(--side); top: 0; width: min(420px, 33vw); background: var(--brick); color: var(--cream); border: var(--edge); border-top: 0; border-radius: 0 0 18px 18px; padding: 34px 32px 28px; box-shadow: inset 0 0 0 5px var(--brick), inset 0 0 0 7px var(--turmeric); }
+.board h1 { font-size: clamp(2.9rem, 5vw, 4.6rem); line-height: 1; }
+.board .line { color: var(--turmeric); font-weight: 600; font-size: 1.2rem; margin-top: 10px; }
+.board .say { margin: 18px 0; }
+.still { position: absolute; right: 16px; bottom: 16px; min-height: 44px; font-size: .95rem; padding: 6px 14px; border-width: 2px; }
+
+section:not(.hero) { padding: clamp(56px, 9vw, 112px) var(--side); }
+
+.how ol { list-style: none; padding: 0; margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(24px, 4vw, 64px); }
+.how li { border-top: 6px solid var(--turmeric); padding-top: 18px; }
+.how li:nth-child(2) { border-color: var(--leaf); }
+.how li:nth-child(3) { border-color: var(--brick); }
+.how h3 { font-size: 2.2rem; }
+
+/* A shop shelf */
+.goods { background: var(--night); color: var(--cream); }
+.under { font-size: 1.25rem; margin-top: 12px; }
+.shelf { list-style: none; padding: 0; margin-top: 40px; display: grid; grid-template-columns: repeat(5, 1fr); row-gap: 48px; }
+.shelf li { position: relative; padding: 0 14px 0 0; display: flex; flex-direction: column; }
+/* The pictures differ in height: each stands on the shelf with its foot, 10 of its 120 units above its lower edge. */
+.shelf img { width: 62%; height: auto; margin: 0 auto -3%; position: relative; z-index: 1; }
+@media (min-width: 821px) { .shelf { grid-auto-rows: auto; row-gap: 0; } .shelf li { margin-bottom: 48px; display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; align-items: start; } .shelf img { align-self: end; } }
+.shelf .tag { display: block; background: var(--turmeric); color: var(--ink); border-block: var(--edge); margin-right: -14px; padding: 14px 14px 10px; font-size: 1.35rem; text-align: center; }
+.shelf li:nth-child(5n) .tag { margin-right: 0; }
+.shelf h3 { margin: 18px 0 4px; }
+.more { display: none; }
+
+.streets { background: var(--turmeric); }
+.walk { margin-top: 32px; display: grid; gap: 28px; }
+.walk figure { border: var(--edge); border-radius: 14px; overflow: hidden; background: var(--ink); color: var(--cream); }
+.walk img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.walk figcaption { padding: 14px 22px; font-size: 1.2rem; }
+.signs { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+.signs button { width: 100%; height: 100%; min-height: 56px; padding: 10px 14px; line-height: 1.25; text-align: left; color: var(--cream); background: var(--leaf); }
+.signs button:hover { background: var(--night); }
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* One street, opened from its sign */
+html:has(dialog[open]) { overflow: hidden; }
+.street { margin: auto; width: min(1080px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; overflow: auto; overscroll-behavior: contain; border: var(--edge); border-radius: 16px; background: var(--cream); color: var(--ink); }
+.street::backdrop { background: rgb(42 26 18 / .72); }
+.inside { padding: 0 clamp(16px, 3vw, 32px) 24px; }
+.street .head { position: sticky; top: 0; z-index: 3; display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-inline: calc(-1 * clamp(16px, 3vw, 32px)); padding: 12px clamp(16px, 3vw, 32px); background: var(--brick); color: var(--cream); border-bottom: var(--edge); }
+.street .head h2 { font-size: clamp(1.6rem, 4vw, 2.4rem); }
+.street .head button { flex: none; }
+.facts { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 16px 0; font-weight: 600; }
+.street ul, .map { list-style: none; padding: 0; }
+.goals { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+.goals li { position: relative; display: flex; align-items: center; gap: 6px; }
+.goals li::before { content: ""; height: 22px; width: 22px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l3 6.6 7.2.8-5.400 4.800 1.500 7.100L12 17.700 5.700 21.300l1.500-7.100L1.800 9.400 9 8.600z' fill='%23F2A71B' stroke='%232A1A12' stroke-width='1.600' stroke-linejoin='round'/%3E%3C/svg%3E") 0 / 22px; }
+.goals li[data-stars="2"]::before { width: 44px; }
+.goals li[data-stars="3"]::before { width: 66px; }
+/* The map: walked from left to right, so the left lane is the upper one. Rain has a strip of its own above the lanes. */
+.road { --lane-high: 84px; display: flex; overflow-x: auto; overscroll-behavior-x: contain; border: var(--edge); border-radius: 12px; background: #C99A62; }
+.road .end { flex: none; align-self: stretch; display: grid; place-items: center; writing-mode: vertical-rl; padding: 0 10px; font-weight: 600; background: var(--turmeric); }
+.map { position: relative; flex: none; height: calc(3 * var(--lane-high) + 52px); background: linear-gradient(var(--cream), var(--cream)) 0 calc(52px + var(--lane-high)) / 100% 2px no-repeat, linear-gradient(var(--cream), var(--cream)) 0 calc(52px + 2 * var(--lane-high)) / 100% 2px no-repeat, linear-gradient(var(--shade), var(--shade)) 0 0 / 100% 52px no-repeat; }
+.map li { position: absolute; z-index: 1; top: calc(52px + var(--lane, 0) * var(--lane-high) + 14px); }
+.map button { width: 52px; height: 56px; min-height: 0; padding: 4px; display: grid; place-items: center; border-width: 2px; background: var(--turmeric); }
+.map .sold button { background: var(--cream); }
+.map button[aria-pressed=true] { outline: 4px solid var(--brick); }
+.map img { max-width: 40px; max-height: 44px; width: auto; height: 44px; object-fit: contain; }
+.map .turned { transform: scaleX(-1); }
+.map .wet { z-index: 0; top: 0; width: 324px; height: 100%; background: rgb(47 127 147 / .35); pointer-events: none; }
+.map .wet button { pointer-events: auto; height: 46px; margin: 3px; background: #C9DCE4; }
+.map .wet img { height: 36px; }
+.told { min-height: 3.2em; max-width: none; padding: 12px 0; }
+.lists { display: grid; grid-template-columns: 1fr 1fr; gap: 24px clamp(24px, 5vw, 56px); margin-bottom: 24px; }
+.lists li { display: grid; grid-template-columns: 48px 1fr auto; align-items: center; gap: 12px; padding: 6px 0; border-bottom: 2px solid var(--shade); }
+.lists li img { width: 48px; height: 44px; object-fit: contain; }
+.street > .inside > img { width: 100%; height: auto; border: var(--edge); border-radius: 12px; }
+.street img[hidden] { display: none; }
+.steps { display: flex; justify-content: space-between; gap: 12px; margin-top: 24px; }
+.steps button:disabled { opacity: .45; cursor: default; }
+
+.calls { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+.calls button { min-height: 60px; padding: 10px 26px; background: var(--shade); font-size: 1.2rem; }
+.calls button.on { background: var(--brick); color: var(--cream); }
+
+.asks { background: var(--shade); }
+.asks details { border-bottom: 2px solid var(--ink); max-width: 820px; }
+.asks details:first-of-type { margin-top: 24px; }
+summary { cursor: pointer; font-weight: 600; padding: 16px 0; min-height: 48px; }
+.asks summary { font-size: 1.3rem; }
+.asks details p { padding-bottom: 20px; }
+
+.paper iframe { display: block; width: 100%; height: 860px; margin: 28px 0; border: var(--edge); border-radius: 16px; background: var(--cream); }
+
+/* Google's own badge, as supplied. The code stands on white so that phones can read it. */
+.play { display: inline-block; border-radius: 9px; }
+.play img { width: auto; height: 57px; }
+.qr p { font-weight: 600; line-height: 1.35; }
+.qr img { flex: none; border-radius: 8px; }
+.board .qr { display: flex; align-items: center; gap: 16px; margin-top: 16px; }
+.get { background: var(--night); color: var(--cream); display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(28px, 5vw, 72px); align-items: center; }
+.get .banner { width: 100%; height: auto; border: var(--edge); border-radius: 16px; }
+.ways { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: 24px; }
+.ways .qr p { max-width: 184px; margin-top: 8px; }
+
+footer { background: var(--deep); color: var(--cream); padding: 48px var(--side) 40px; border-top: var(--edge); }
+footer .brandline { font-size: 2.4rem; }
+footer p { margin-bottom: 8px; }
+.credits p { max-width: 80ch; font-size: 1rem; }
+
+.paper { padding: clamp(40px, 7vw, 88px) var(--side); max-width: 860px; }
+.paper h1 { font-size: clamp(2.8rem, 7vw, 4.4rem); }
+.paper h2 { font-size: 1.8rem; margin: 32px 0 6px; }
+.paper .date { margin-top: 12px; }
+.back { margin-top: 48px; font-weight: 600; }
+.big { display: inline-block; font-weight: 600; font-size: 1.2rem; padding: 8px 0; }
+
+:lang(bn) .board h1 { font-size: clamp(2.6rem, 4.4vw, 4rem); line-height: 1.2; }
+:lang(bn) h2, :lang(bn) h3 { line-height: 1.3; }
+
+@media (max-width: 1100px) and (min-width: 821px) { .board { padding: 26px 24px 22px; } }
+@media (max-width: 1100px), (max-height: 720px) { .board .qr { display: none; } }
+@media (max-width: 820px) {
+  .get { grid-template-columns: 1fr; }
+  .qr { display: none; }      /* this is the phone it would be read with */
+  .hero { display: flex; flex-direction: column-reverse; }
+  .board { position: static; width: auto; border-width: 0 0 3px; border-radius: 0; padding: 26px var(--side) 24px; box-shadow: none; text-align: center; }
+  .board .say { margin-inline: auto; }
+  .stage { height: min(68svh, 560px); }
+  .how ol { grid-template-columns: 1fr; }
+  .shelf { grid-template-columns: 1fr; gap: 14px; }
+  .shelf li { display: grid; grid-template-columns: 116px 1fr auto; column-gap: 16px; align-items: center; padding: 0 0 12px; border-bottom: 3px solid var(--turmeric); }
+  .shelf img { grid-row: 1 / 3; width: 100%; margin: 0; padding: 0 10px; }
+  .shelf h3 { margin: 0; align-self: end; }
+  .shelf p { grid-column: 2 / 4; align-self: start; font-size: 1.05rem; line-height: 1.4; }
+  .shelf .tag { order: 0; grid-column: 3; grid-row: 1; margin: 0; border: 2px solid var(--ink); border-radius: 8px; font-size: 1.1rem; padding: 4px 12px 2px; }
+  .shelf.short li:nth-child(n + 16) { display: none; }
+  .more:not([hidden]) { display: block; margin: 24px auto 0; }
+  .walk { gap: 16px; }
+  .signs { grid-template-columns: 1fr 1fr; }
+  .signs button { padding: 8px 10px; font-size: 1rem; }
+  .street { width: 100vw; max-width: none; height: 100dvh; max-height: none; border: 0; border-radius: 0; }
+  .road { --lane-high: 74px; }
+  .lists { grid-template-columns: 1fr; }
+  .calls { display: grid; grid-template-columns: 1fr 1fr; }
+  .calls button { padding: 10px; font-size: 1.05rem; }
+}
+@media (max-width: 420px) { .brand span { font-size: 1.25rem; } .tongue button { padding: 6px 10px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }

@@ -1,0 +1,4 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='360' height='306' viewBox='0 0 120 102'><linearGradient id='g' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#8CC63F'/><stop offset='1' stop-color='#3B7A2A'/></linearGradient><g stroke='#2A1A12' stroke-width='4' stroke-linejoin='round' stroke-linecap='round' fill='none'><path d='M60 14 C92 12 110 34 108 54 C106 78 84 92 60 92 C36 92 14 78 12 54 C10 34 28 12 60 14 Z' fill='url(#g)'/>
+<path d='M34 22 Q60 34 86 22 Q80 10 60 10 Q40 10 34 22 Z' fill='#FBF6E2'/><ellipse cx='60' cy='18' rx='13' ry='5' fill='#8A5A2C' stroke-width='3'/>
+<path d='M62 18 L82 2' stroke-width='8'/><path d='M62 18 L82 2' stroke='#F4738B' stroke-width='4'/>
+<path d='M38 34 Q32 58 42 84 M82 34 Q88 58 78 84' stroke='#2F6A22' stroke-width='3'/></g><path d='M22 54 Q22 40 30 32' stroke='#D3F09A' stroke-width='6' stroke-linecap='round' fill='none'/></svg>

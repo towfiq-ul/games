@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='360' height='300' viewBox='0 0 120 100'><linearGradient id='w' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#74BC5B'/><stop offset='1' stop-color='#25683F'/></linearGradient><g stroke='#2A1A12' stroke-width='4' stroke-linejoin='round' stroke-linecap='round' fill='none'>
+<ellipse cx='60' cy='50' rx='51' ry='40' fill='url(#w)'/>
+<g stroke='#174B2E' stroke-width='7'><path d='M60 12 Q55 30 61 50 Q56 70 60 88'/><path d='M43 15 Q26 31 32 50 Q26 68 42 85'/><path d='M77 15 Q94 31 88 50 Q94 68 78 85'/>
+<path d='M22 27 Q10 45 20 71' stroke-width='5'/><path d='M98 27 Q110 45 100 71' stroke-width='5'/></g>
+<ellipse cx='60' cy='50' rx='51' ry='40'/>
+<path d='M60 12 C60 6 68 6 73 9' stroke-width='5'/>
+<path d='M27 34 C31 27 37 23 42 21' stroke='#D9F2BE' stroke-width='6'/>
+</g></svg>

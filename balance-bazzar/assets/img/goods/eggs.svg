@@ -1,0 +1,7 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='360' height='234' viewBox='0 0 120 78'><linearGradient id='e' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#FFFDF6'/><stop offset='1' stop-color='#E6CDA6'/></linearGradient><linearGradient id='b' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#D99A4A'/><stop offset='1' stop-color='#A5652C'/></linearGradient><g stroke='#2A1A12' stroke-width='4' stroke-linejoin='round' stroke-linecap='round' fill='none'>
+<g fill='url(#e)' stroke-width='3.5'><ellipse cx='46' cy='23' rx='14' ry='13'/><ellipse cx='74' cy='23' rx='14' ry='13'/>
+<ellipse cx='28' cy='33' rx='14' ry='13'/><ellipse cx='92' cy='33' rx='14' ry='13'/><ellipse cx='60' cy='31' rx='15' ry='15'/></g>
+<path d='M10 38 Q60 46 110 38 L98 67 Q60 70 22 67 Z' fill='url(#b)'/>
+<g stroke='#6E3D18' stroke-width='2.5'><path d='M22 40 L28 66'/><path d='M34 40 L38 66'/><path d='M46 40 L48 66'/><path d='M58 40 L58 66'/><path d='M70 40 L68 66'/><path d='M82 40 L78 66'/><path d='M94 40 L88 66'/><path d='M15 49 Q60 56 105 49'/><path d='M19 59 Q60 64 101 59'/></g>
+<path d='M10 38 Q60 46 110 38' stroke='#2A1A12' stroke-width='9'/><path d='M10 38 Q60 46 110 38' stroke='#F0BC6C' stroke-width='4'/>
+</g></svg>

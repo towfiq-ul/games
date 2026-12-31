@@ -1,0 +1,11 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='170' height='280' viewBox='0 0 170 280'><linearGradient id='s' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#F7C04A'/><stop offset='1' stop-color='#DE8A1B'/></linearGradient><g stroke='#2A1A12' stroke-width='4' stroke-linejoin='round' stroke-linecap='round' fill='none'><g transform='rotate(7 85 270)'><path d='M85 172 L85 268' stroke-width='19'/><path d='M85 176 L85 264' stroke='#6A5A52' stroke-width='7'/><path d='M50 226 L120 226' stroke-width='6'/><g transform='translate(0 6)'><path d='M60 146 L58 214' stroke-width='27'/><path d='M60 146 L58 214' stroke='#2B4C7E' stroke-width='19'/><path d='M47 222 L71 222' stroke-width='15'/><path d='M49 222 L69 222' stroke='#6B3A20' stroke-width='8'/></g><g transform='translate(0 -6)'><path d='M110 146 L112 214' stroke-width='27'/><path d='M110 146 L112 214' stroke='#2B4C7E' stroke-width='19'/><path d='M97 222 L121 222' stroke-width='15'/><path d='M99 222 L119 222' stroke='#6B3A20' stroke-width='8'/></g>
+<path d='M56 78 Q85 68 114 78 L118 164 Q85 174 52 164 Z' fill='url(#s)'/>
+<path d='M56 88 L28 122 L36 142 M114 88 L142 122 L134 142' stroke-width='23'/><path d='M56 88 L28 122 L36 142 M114 88 L142 122 L134 142' stroke='#EFAE35' stroke-width='15'/>
+<path d='M24 146 Q85 126 146 146' stroke-width='11'/><path d='M26 146 Q85 126 144 146' stroke='#C9D2D4' stroke-width='5'/>
+<path d='M56 148 L114 148 L108 184 L62 184 Z' fill='#B9783A'/><path d='M58 160 L112 160 M60 172 L110 172' stroke-width='2.5'/>
+<g fill='#F2A71B' stroke-width='3'><circle cx='64' cy='144' r='10'/><circle cx='106' cy='144' r='10'/><circle cx='85' cy='140' r='11' fill='#E2392B'/></g>
+<path d='M62 42 Q60 12 85 12 Q110 12 108 42 Q106 70 85 70 Q64 70 62 42 Z' fill='#9A5F38'/>
+<path d='M60 36 Q58 6 85 6 Q112 6 110 36 Q85 22 60 36 Z' fill='#2C1B16'/>
+<path d='M73 56 Q85 65 97 56' fill='#FFF9EC' stroke-width='3'/><path d='M75 43 L75 45 M95 43 L95 45' stroke-width='6'/>
+<path d='M64 72 Q85 84 106 72 L108 82 Q85 94 62 82 Z' fill='#D9583B' stroke-width='3'/><path d='M104 78 L150 64 L140 80 L156 90 L108 90 Z' fill='#D9583B' stroke-width='3'/>
+<circle cx='126' cy='136' r='7' fill='#FFE08A' stroke-width='3'/></g></g></svg>

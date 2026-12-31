@@ -1,0 +1,9 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='360' height='336' viewBox='0 0 120 112'><linearGradient id='p' x1='0' y1='0' x2='1' y2='0.5'><stop offset='0' stop-color='#E68A56'/><stop offset='0.55' stop-color='#C4562F'/><stop offset='1' stop-color='#8E3420'/></linearGradient><g stroke='#2A1A12' stroke-width='4' stroke-linejoin='round' stroke-linecap='round' fill='none'>
+<path d='M40 24 C42 34 14 38 11 64 C9 88 34 102 60 102 C86 102 111 88 109 64 C106 38 78 34 80 24 Z' fill='url(#p)'/>
+<path d='M30 13 Q60 7 90 13 L86 25 Q60 31 34 25 Z' fill='#D26A3D'/>
+<ellipse cx='60' cy='13' rx='29' ry='4' fill='#5E2314' stroke-width='3'/>
+<g stroke='#FFF4DC' stroke-width='3.5'><path d='M14 57 Q60 69 106 57'/><path d='M14 78 Q60 91 106 78'/>
+<path d='M18 72 L27 63 L36 75 L46 66 L55 78 L65 67 L75 76 L85 64 L94 73 L102 62'/></g>
+<path d='M24 54 C27 47 33 43 39 40' stroke='#F9BD91' stroke-width='6'/>
+</g>
+<g fill='#F2A71B'><circle cx='32' cy='48' r='3'/><circle cx='46' cy='52' r='3'/><circle cx='60' cy='53' r='3'/><circle cx='74' cy='52' r='3'/><circle cx='88' cy='48' r='3'/></g></svg>
