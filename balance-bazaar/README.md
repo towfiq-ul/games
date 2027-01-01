@@ -22,6 +22,6 @@ python3 tools/serve.py        # then open http://localhost:8090/
 - When the game's rules change (`data/tuning.json`), change `RULES` in `js/tray.js` too. Prices and traits (`data/goods.json`) are written in `index.html` and `js/words.js`.
 - When the game's streets change, run `tools/streets.py` again. What each trouble does is told in `js/words.js` (`r_...`), its picture is in `assets/img/road`.
 - The pictures of 38 goods in `assets/img/goods` come from `scripts/make_goods_pictures.py` in the game's folder.
-- The folder is spelled `balance-bazzar` on purpose: the game links to this address (`game/src/links.gd`). Do not rename it.
+- The game links to this folder (`game/src/links.gd`). Until build 20 it used the old spelling, `balance-bazzar`. The pages in `../balance-bazzar` send those players on to here: keep them.
 - **Privacy policy:** it describes version 1.0.0, without ads. If ads are turned on in the game, change it first. Its address goes into the Play Console, so it must be online before the game is.
 - Sources and licences are under "Credits" on the page; the font licences are in `assets/fonts/`.

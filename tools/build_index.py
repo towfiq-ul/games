@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fill the list of games in index.html from the folders in this repo.
 
-A folder is a game when it holds an index.html. Everything on its card comes from that page's own <head>:
+A folder is a game when it holds an index.html that does not just send the visitor elsewhere. Everything on its card comes from that page's own <head>:
 
   name         og:title (else <title>), up to the first ": "
   line         og:description (else description)
@@ -116,7 +116,8 @@ def main():
         if not folder.is_dir() or folder.name.startswith("."):
             continue
         if (folder / "index.html").is_file():
-            folders.append(folder)
+            if 'http-equiv="refresh"' not in (folder / "index.html").read_text(encoding="utf-8"):
+                folders.append(folder)
         elif not any(folder.iterdir()):
             # What a folder with its own .git turns into after a push.
             print(f"::warning::{folder.name} is empty. If it is a separate git repo, its files were not pushed.")
