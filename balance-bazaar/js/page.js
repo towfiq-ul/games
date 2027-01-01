@@ -25,7 +25,7 @@
       const src = `assets/img/${el.dataset.pic.replace("{}", lang)}`;
       if (el.getAttribute("src") !== src) el.src = src;
     }
-    for (const el of all("[data-n]")) el.textContent = `${number(+el.dataset.n)} ${WORDS[lang].taka}`;
+    for (const el of all("[data-n]")) el.textContent = `${number(+el.dataset.n)} ${WORDS[lang].coins}`;
     for (const b of all("[data-lang]")) b.setAttribute("aria-pressed", b.dataset.lang === lang);
     if (form) {      // the form keeps what was typed when it opens again in the other language
       const src = `https://contact.advancedinventorybd.com/?app=balancedbazaar&lang=${lang}`;

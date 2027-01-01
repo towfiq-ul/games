@@ -24,7 +24,7 @@
   const nameOf = (kind, what) => say(kind === "stall" ? what : `r_${kind}`);
   function about(kind, what) {
     if (kind !== "stall") return say(`r_${kind}B`);
-    return `${number(PAY[what])} ${say("taka")}. ${say(what + "B")}`;
+    return `${number(PAY[what])} ${say("coins")}. ${say(what + "B")}`;
   }
   const PAY = {};
   for (const li of document.querySelectorAll("#shelf li")) PAY[li.querySelector("h3").dataset.t] = +li.querySelector(".tag").dataset.n;
@@ -41,7 +41,7 @@
     part("name").textContent = `${number(i + 1)}. ${WORDS[document.documentElement.lang].streets[i]}`;
     part("hour").textContent = say(`hour${street.hour}`);
     part("stars").replaceChildren(...street.stars.map((pay, n) => {
-      const li = make("li", "", `${number(pay)} ${say("taka")}`);
+      const li = make("li", "", `${number(pay)} ${say("coins")}`);
       li.dataset.stars = n + 1;
       li.prepend(make("span", "unseen", `${say("starsN", n + 1)}: `));
       return li;
@@ -70,7 +70,7 @@
     const sold = [...new Set(street.things.filter((t) => t[2] === "stall").map((t) => t[3]))].sort((a, b) => PAY[a] - PAY[b]);
     part("sold").replaceChildren(...sold.map((good) => {
       const li = make("li");
-      li.append(image("stall", good), make("span", "", say(good)), make("b", "", `${number(PAY[good])} ${say("taka")}`));
+      li.append(image("stall", good), make("span", "", say(good)), make("b", "", `${number(PAY[good])} ${say("coins")}`));
       return li;
     }));
     const met = {};
